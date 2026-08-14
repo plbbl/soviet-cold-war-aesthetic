@@ -1,0 +1,5 @@
+interface:
+  display_name: "苏联冷战海报美学"
+  short_description: "苏联冷战海报的艺术指导、版式规范与下游提示词"
+  brand_color: "#124E85"
+  default_prompt: "Use $soviet-cold-war-aesthetic as an art-direction layer: classify the period and branch, choose GOLDEN-SYSTEM, FOCUS-SYSTEM, or QUOTE-SYSTEM, define the visual contract and downstream prompt, and keep functional cream-paper text fields and offset-print texture without decorative empty space. This skill does not generate the final image."
