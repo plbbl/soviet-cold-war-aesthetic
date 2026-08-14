@@ -1,6 +1,6 @@
 ---
 name: soviet-cold-war-aesthetic
-description: "Provide art direction for original Soviet Cold War visual language: classify references, choose the period and branch, define content-weighted composition, palette, print treatment, typography handoff, motion logic, critique criteria, no-image visual contracts, and downstream image prompts. Use for space science, public construction, labor and education, peace/nuclear anxiety, Marxist-Leninist ideology, international friendship, or Intourist tourism briefs. This is an aesthetic-guidance skill, not an image-generation or image-editing skill: it does not call image APIs or create the final bitmap. Do not use for wartime mobilization, 1919–1930s constructivism, or non-Soviet labor posters."
+description: "Provide historically situated art direction for original Soviet Cold War visual language: classify references, choose the period and branch, define content-weighted composition, palette, print treatment, typography handoff, motion logic, critique criteria, no-image visual contracts, and downstream image prompts. Use for historical visual analysis and original briefs about space science, public construction, labor and education, peace/nuclear anxiety, Marxist-Leninist ideology, international friendship, or Intourist tourism. This is an aesthetic-guidance skill, not an image-generation or image-editing skill: it does not call image APIs or create the final bitmap. Do not use for wartime mobilization, 1919–1930s constructivism, or non-Soviet labor posters."
 ---
 
 # 苏联冷战海报美学
@@ -13,7 +13,7 @@ description: "Provide art direction for original Soviet Cold War visual language
 
 > 把一个社会对未来的想象，组织成可以远读的公共系统。
 
-这里的“冷战美学”不是只有火箭，也不是泛化的红蓝复古。它包含科学竞赛、工业建设、劳动教育、和平与核威胁、马克思主义—列宁主义的官方谱系、国际友谊，以及面向外国游客的 Intourist 视觉。它既可以为下游生图提供完整方向，也可以在不生图时输出可交给设计师、排版师、动效师的视觉合同。
+这里的“冷战美学”不是只有火箭，也不是泛化的红蓝复古。它包含科学竞赛、工业建设、劳动教育、和平与核威胁、马克思主义—列宁主义的官方谱系、国际友谊，以及面向外国游客的 Intourist 视觉。这里处理的是历史视觉机制的研究与原创转译，不把历史口号自动当成当代政治主张。它既可以为下游生图提供完整方向，也可以在不生图时输出可交给设计师、排版师、动效师的视觉合同。
 
 ## Tool boundary
 
@@ -27,7 +27,7 @@ description: "Provide art direction for original Soviet Cold War visual language
 
 当用户给出一张“我喜欢这个版本”的参考图时，先把它标成 `GOLDEN-REFERENCE`，其构图、密度、材料和色彩优先级高于本技能的通用冷战符号。不要因为出现“苏联”就自动加入红星、锤镰、火箭、俄文口号或黑色宇宙。
 
-本项目当前锁定的黄金锚点是：**`BUILDING-SYSTEM / STRUCTURED-SYSTEM` 结构化建设系统海报**。黄金参考资产见 `assets/golden-reference-structured-system.png`。它是用户选定的工作参考，不声称是某张历史原作；借用的是冷战公共建设、教育、工业与对外现代化宣传的版式机制：
+本项目当前锁定的黄金锚点是：**`BUILDING-SYSTEM / STRUCTURED-SYSTEM` 结构化建设系统海报**。黄金参考资产见 `assets/golden-reference-structured-system.png`。它是本技能的工作参考，不声称是某张历史原作；借用的是冷战公共建设、教育、工业与对外现代化宣传的版式机制：
 
 - 3:4 竖幅；四周保留薄的暖纸边，主体内容约占 94%—96%；
 - `GOLDEN-SYSTEM` 专属：左侧约 35%—50% 是连续奶油色功能性文字区，作为标题、引文和口播字幕的安全区；这个比例只在复现这张参考图或用户明确要求“大留白版式”时采用，不是全技能默认值；
@@ -80,17 +80,17 @@ description: "Provide art direction for original Soviet Cold War visual language
 
 代表结构是火箭、轨道、卫星、原子、地球、星空、无线电、科学家和向上斜线。颜色鲜明，蓝、红、白、黄、橙可以并置；画面相信科学和劳动能够把未来变成现实。
 
-用户参考图中的核心样本：7、8、10、12。
+空间科学校准重点：火箭、轨道、地球、红色手势和宇航员通过大块关系组织未来叙事。
 
 ### B. 1965—1982：建设、制度与和平
 
 代表结构是工人、工厂、城市、学校、地铁、公共设施、马克思/列宁肖像、和平鸽、旗帜、成组人物和大块文字。它更正式、更稳定、更像公共机构持续发布的视觉系统，常用红、米白、黑、暗蓝、黄。本技能当前的默认子语法 `STRUCTURED-SYSTEM` 属于这一分支：用右侧多层平台、微型劳动者、连接线和下方环境基座，把“制度正在工作”画成一个可远读的系统剖面。
 
-用户参考图中的核心样本：2、9、17；3、11、15可作为早期工业化的历史旁支，不作为本技能的主年代样本。
+建设与制度校准重点：劳动、教育、工业、和平与公共设施形成可读的工作系统；早期工业化样例仅作为历史旁支，不作为本技能的主年代样本。
 
 ### C. 1950—1980 年代：Intourist / 对外旅游图形
 
-用户参考图中的 4、5、6、8 体现了苏联对外旅游海报的另一面：地标、风景、交通、地图、火箭、海岸和现代化国家形象。它们属于冷战时期的文化外交与旅游传播，但不等于共产主义意识形态宣传。
+旅游与文化外交校准样例体现了苏联对外旅游海报的另一面：地标、风景、交通、地图、火箭、海岸和现代化国家形象。它们属于冷战时期的文化外交与旅游传播，但不等于共产主义意识形态宣传。
 
 使用时标记为 TOURISM / 对外宣传，不要把它们和 IDEOLOGY / 意识形态混成一套。
 
@@ -98,9 +98,9 @@ description: "Provide art direction for original Soviet Cold War visual language
 
 - 1941—1945 的战时命令、母亲、前线、保密和牺牲属于 soviet-wartime-aesthetic；
 - 1919—1930 年代 ROSTA、构成主义、早期摄影蒙太奇和第一轮工业化海报属于早期苏联旁支；
-- 用户参考图 1、3、11、13、15 只能用于研究“早期工业/现代主义来源”，不能证明冷战年代；
-- 用户参考图 16、18 是非苏联工运图形，不能作为苏联海报的直接风格依据；
-- 用户参考图 14 更像后来的复古再设计，除非查到原始出处，否则不作为历史证据；
+- 早期工业/现代主义样例只能用于研究来源，不能单独证明冷战年代；
+- 非苏联工运图形不能作为苏联海报的直接风格依据；
+- 来源不明的后期复古再设计不能作为历史证据，除非先查到原始出处；
 - 不能用“俄罗斯”“红色”“锤镰”三个符号替代年代判断。
 
 ## Invocation routing
@@ -208,7 +208,7 @@ description: "Provide art direction for original Soviet Cold War visual language
 
 ## Calibration notes from the development reference set and first image pass
 
-开发阶段参考集中真正适合作为本技能主参考的，是 7、8、9、10、12 和 17：它们分别把火箭、轨道、地球、宇航员、红色手势、和平/核风险组织成大块关系。4、5、6 是 Intourist 旅游与文化外交，3、11、13、15 是早期工业化或文化海报，16、18 不是苏联海报；这些边界不能在执行时被混用。原始参考图不随公开仓库分发。
+校准集合中适合作为本技能主参考的是空间科学、建设系统、和平/核风险等分支样例：它们把火箭、轨道、地球、宇航员、红色手势、和平与风险组织成大块关系。旅游样例用于 Intourist 旅游与文化外交；早期工业化或非苏联图形只作为边界参照。这些分支不能在执行时被混用；未获公开许可的历史参考图不随仓库分发。
 
 首轮样张的结论：
 
@@ -275,7 +275,7 @@ description: "Provide art direction for original Soviet Cold War visual language
 - 科学蓝 #163B72、冷蓝 #2E6C9E；
 - 未来黄 #E9B83F、橙红 #E25C2C；
 - 建设棕/砖红 #7C3028；
-- 单张主色 4—6 种；用户参考中较鲜明的蓝红黄可以保留，但禁止发光渐变；
+- 单张主色 4—6 种；校准样例中较鲜明的蓝红黄可以保留，但禁止发光渐变；
 - 用硬边平色、块面重叠、照片蒙太奇或丝网/平版印刷纹理；
 - 文字使用窄体无衬线或几何大写，英文和俄文可作为历史视觉参考，中文后期采用粗重无衬线；
 - 背景要有纸、墙、印刷或公共展示的物理感，不能像 3D 游戏菜单。
@@ -395,7 +395,7 @@ Avoid: glass office tower, architectural visualization, SaaS dashboard, card gri
 
 ## Reference navigation
 
-Read examples/reference-study.md before making a historical claim. If the user supplies a reference set, classify the supplied files directly and do not assume that a private/local reference catalog is bundled with this skill. For final image generation or editing, hand the visual contract to the separately installed image-generation skill and follow that skill's prompt-craft guidance.
+Read examples/reference-study.md before making a historical claim. If a reference set is supplied, classify the supplied files directly and do not assume that local reference files are bundled with this skill. For final image generation or editing, hand the visual contract to the separately installed image-generation skill and follow that skill's prompt-craft guidance.
 
 ## Final check
 

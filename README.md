@@ -1,8 +1,8 @@
 <div align="center">
 
-# Soviet Cold War Aesthetic
+# 苏联冷战海报美学
 
-### Art Direction for Codex
+### Soviet Cold War Aesthetic Direction for Codex
 
 <p>
   <img src="https://img.shields.io/badge/Codex%20Skill-soviet--cold--war--aesthetic-163B72?style=flat-square" alt="Codex Skill">
@@ -11,207 +11,202 @@
   <img src="https://img.shields.io/badge/status-public%20preview-D9342B?style=flat-square" alt="Public preview">
 </p>
 
-<p><strong>English</strong> · <a href="README.zh-CN.md">中文</a></p>
+<p><a href="README.en.md"><strong>English</strong></a> · <strong>中文</strong></p>
 
-<p><strong>Not a red filter or a pile of rockets: a visual system for organizing a society's image of the future.</strong></p>
+<p><strong>不是“加一点红色和火箭”，而是把一个社会对未来的想象，组织成可以远读的公共系统。</strong></p>
 
-<img src="examples/showcase/19-lakeside-future-city.png" alt="Lakeside future city in the Soviet Cold War structured-system language" width="540">
+<img src="examples/showcase/19-lakeside-future-city.png" alt="湖畔未来城市：苏联冷战结构化公共系统海报样张" width="540">
 
 </div>
 
 > [!IMPORTANT]
-> This is an **art-direction skill** for Codex. It defines historical branch, composition, proportions, palette, print treatment, typography handoff, motion logic, critique criteria, and downstream prompts. When an image is needed, pass the resulting visual contract to GPT Image or another execution workflow.
+> 这是一个**美学指导 skill**。它负责历史分支、构图、比例、色彩、印刷材质、文字交接、动效逻辑、视觉批评和下游 prompt；在需要成图时，可把它输出的视觉合同交给 GPT Image 或其他执行工具。
 
-## Positioning
+English: this is an art-direction layer for Codex. It produces visual contracts and downstream prompts that can be handed to GPT Image or another design workflow for rendering.
 
-This repository sits between a creative brief and an image/design execution layer. It turns a vague request for “Soviet style” into a concrete visual contract: what period is being referenced, what social promise the image carries, how the subject occupies the frame, how the color roles interact, and what should be added in post-production.
+## 它解决什么问题
 
-The skill supports both `NO-IMAGE-DIRECTION` briefs and `IMAGE-DIRECTION` prompts. The GPT Image redraw example below shows the complete handoff from an ordinary landscape photograph to an original poster image.
+很多“苏联风”最后只剩下红色、锤镰、火箭、俄文假字和复古颗粒。本 skill 把风格拆成可以执行、可以检查的关系：
 
-## What it solves
+- 先判断大致年代和传播分支，再决定视觉语气；
+- 先确定社会承诺和主结构，再放人物、工具、地标或火箭；
+- 用主体占比、文字区比例、平台层数、连接线数量和色彩角色约束画面；
+- 把中文、俄文、英文、Logo、日期和二维码交给后期排版；
+- 允许“没有图片”的任务直接得到一份完整的视觉合同；
+- 需要生成图片时，输出可直接交给下游图像工具的 `IMAGE-DIRECTION` prompt。
 
-Many “Soviet-style” images stop at red, a hammer and sickle, a rocket, fake Cyrillic, and retro grain. This skill makes the visual language executable and reviewable:
+## 四个冷战分支
 
-- identify the approximate period and communication branch before choosing the tone;
-- establish the social promise and primary structure before adding people, tools, landmarks, or rockets;
-- constrain the frame with subject share, title-zone share, platform count, connector count, and color roles;
-- hand Chinese, Russian, English, logos, dates, and QR codes to the post-production typography stage;
-- turn a no-image request into a complete visual contract;
-- output a downstream `IMAGE-DIRECTION` prompt when a rendering tool is part of the workflow.
-
-## Four Cold War branches
-
-| Branch | Approx. period | Social promise | Primary visual grammar |
+| Branch | 大致时期 | 社会承诺 | 视觉主语法 |
 |---|---:|---|---|
-| `SPACE-SCIENCE` | 1957–1965 | Science, labor, and a shared future | Rockets, orbit, Earth, satellites, ascent lines, deep-blue field |
-| `BUILDING-SYSTEM` | 1965–1982 | Education, production, institutions, and public construction | Factories, schools, bridges, metro, sectional platforms, miniature workers |
-| `PEACE-NUCLEAR` | Mid-to-late Cold War | Peace, risk awareness, and nuclear anxiety | Black/deep-blue space, one white line or symbol, restrained warning red |
-| `TOURISM-Intourist` | 1950s–1980s | Cultural exchange and a modern national image | Landmarks, maps, transport, coastlines, lakes, outward legibility |
+| `SPACE-SCIENCE` | 1957–1965 | 科学、劳动和共同未来 | 火箭、轨道、地球、卫星、上升线、深蓝场 |
+| `BUILDING-SYSTEM` | 1965–1982 | 教育、生产、制度和公共建设 | 工厂、学校、桥、地铁、平台剖面、微型劳动者 |
+| `PEACE-NUCLEAR` | 冷战中后期 | 和平、风险意识和核威胁 | 黑/深蓝空间、单一白线或符号、少量警示红 |
+| `TOURISM-Intourist` | 1950s–1980s | 文化交流和现代化国家形象 | 地标、地图、交通、海岸、湖面、对外可读性 |
 
-Tourism posters can be bright, elegant, and graphic without becoming ideological propaganda. Space posters can be political and social without collapsing into generic NASA science fiction.
+旅游海报可以明亮、优雅、图形化，但不自动等于马克思主义意识形态宣传；航天海报也不能被简化成普通 NASA 科幻。
 
-## Three layout modes
+## 三种版式模式
 
-| Mode | Use it for | Default proportion logic |
+| Mode | 什么时候用 | 默认比例关系 |
 |---|---|---|
-| `GOLDEN-SYSTEM` | A direct request for the repository's structured reference language | Functional text zone 35–50%; right-side platform system 45–55% |
-| `FOCUS-SYSTEM` | Covers, promo art, one subject, or a strong hook | Subject/system 55–70%; title zone only what the real copy needs, usually 15–30% |
-| `QUOTE-SYSTEM` | A Marxist classic quotation, long title, or question-led essay | Real text block 35–55%; subject/system 30–50% |
+| `GOLDEN-SYSTEM` | 用户明确要求复刻本项目的结构化参考 | 左侧功能文字区 35–50%，右侧平台系统 45–55% |
+| `FOCUS-SYSTEM` | 封面、宣传图、单一主体或强钩子 | 主体/系统 55–70%，文字区只占真实文案需要的 15–30% |
+| `QUOTE-SYSTEM` | 马克思主义经典引文、长标题、问题意识 | 真实文字块 35–55%，主体/系统 30–50% |
 
-Whitespace is a functional zone, not the goal. When there is no real title, quotation, or subtitle, the layout does not reserve a giant empty panel; the subject silhouette must remain instantly readable as a thumbnail.
+留白是**功能区**，不是审美目标。没有真实标题、引文或字幕时，不预留一整块空白；缩略图下主体轮廓必须一秒可辨。
 
-## Core workflow
+## 核心工作流
 
 ```text
-Brief / reference image
+用户 brief / 参考图
         ↓
-Classify period, branch, and social promise
+判断年代、分支和社会承诺
         ↓
-Choose GOLDEN / FOCUS / QUOTE
+选择 GOLDEN / FOCUS / QUOTE
         ↓
-Write the visual contract: canvas, zones, subject, palette, print, boundaries
+输出视觉合同：画布、分区、主体、色板、材质、禁区
         ↓
-Hand the contract to GPT Image, another image tool, or a designer
+可选：把合同交给独立图像工具或设计师执行
         ↓
-Review with the three-glance test and historical-boundary checks
+按三眼测试和时代边界做视觉批评
 ```
 
-### Minimum handoff
+### 最低交付字段
 
-Every `NO-IMAGE-DIRECTION` brief should include:
+每次 `NO-IMAGE-DIRECTION` 至少包含：
 
-1. branch / period / audience / social promise;
-2. layout mode and content priority;
-3. one-sentence visual thesis;
-4. canvas, aspect ratio, and safe area;
-5. zone map and subject/title proportions;
-6. primary silhouette, supporting layers, and connectors;
-7. shape grammar, density ceiling, and color roles;
-8. type and accurate-copy handoff for post-production;
-9. material and registration treatment;
-10. prohibited drift;
-11. thumbnail / three-glance test;
-12. handoff checklist.
+1. branch / period / audience / social promise；
+2. 版式模式和内容优先级；
+3. 一句话 visual thesis；
+4. 画布、比例和安全区；
+5. zone map 及主体/文字比例；
+6. 主轮廓、支撑层和连接关系；
+7. 形状语法、密度上限和色彩角色；
+8. 字体与准确文案的后期交接；
+9. 材质/套印处理；
+10. prohibited drift；
+11. thumbnail / three-glance test；
+12. handoff checklist。
 
-## Quick start
+## 快速开始
 
-### Install as a Codex skill
+### 安装为 Codex skill
 
 ```bash
 git clone https://github.com/plbbl/soviet-cold-war-aesthetic.git \
   "${CODEX_HOME:-$HOME/.codex}/skills/soviet-cold-war-aesthetic"
 ```
 
-Then invoke it in Codex:
+然后在 Codex 中使用：
 
 ```text
 Use $soviet-cold-war-aesthetic.
 Delivery: NO-IMAGE-DIRECTION.
-Topic: “人不应该被工作耗尽”, for a young audience, as a 1965–1982 BUILDING-SYSTEM visual contract.
-Give me the canvas, layout, subject, palette, print treatment, boundaries, and post-production type plan.
+Topic: “人的发展不应被工作耗尽”，面向年轻人，做一张 1965–1982 BUILDING-SYSTEM 视觉合同。
+不要生成图片，给出画布、版式、主体、色板、材质、禁区和后期排字方案。
 ```
 
-When rendering is part of the next step, hand the contract to an image tool:
+如果需要实际成图，再把它输出的 `IMAGE-DIRECTION` prompt 交给你选择的独立图像工具：
 
 ```text
 Use $soviet-cold-war-aesthetic to write the visual contract and downstream image prompt.
-Then use that prompt to redraw the supplied landscape photo as an original Soviet Cold War Intourist poster.
-Preserve the landmark's spatial relationship, keep the subject content-first, and add all accurate copy in post-production.
+Do not call an image tool in this step. Keep all accurate Chinese copy for post-production.
 ```
 
-## GPT Image redraw: landscape photo → poster
+## 样张画廊
 
-This is the concrete redraw path: an ordinary West Lake landscape photograph is used as the input reference, the `TOURISM-Intourist` branch supplies the art direction, and GPT Image produces an original poster translation. The pagoda remains on the right, the hills remain on the left, and the lake and boats remain in the lower field; the photograph becomes a limited-ink, hard-edged, tactile print system.
+下面的图片是本项目最近一轮测试中生成的原创样张，用来展示指导系统的不同分支和版式，不是历史原作的复制品。准确标题均应后期排版。
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="examples/gpt-image-redraw/input-leifeng-pagoda.jpg" alt="Original West Lake landscape photograph with Leifeng Pagoda" width="100%"><br>
-      <sub><strong>INPUT</strong> · ordinary landscape photograph</sub>
+      <img src="examples/showcase/01-structured-learning-center.png" alt="结构化学习中心" width="100%"><br>
+      <sub><strong>FOCUS-SYSTEM</strong> · 学习中心结构系统</sub>
     </td>
     <td width="50%" align="center">
-      <img src="examples/gpt-image-redraw/output-leifeng-pagoda-gpt-image.png" alt="GPT Image redraw of the West Lake landscape as a Soviet Cold War travel poster" width="100%"><br>
+      <img src="examples/showcase/05-industrial-education-system.png" alt="工业教育系统" width="100%"><br>
+      <sub><strong>BUILDING-SYSTEM</strong> · 工业、桥梁与技术教育</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="examples/showcase/06-space-science-rocket.png" alt="航天科学海报" width="100%"><br>
+      <sub><strong>SPACE-SCIENCE</strong> · 红手、火箭、地球与轨道</sub>
+    </td>
+    <td align="center">
+      <img src="examples/showcase/09-book-to-reality.png" alt="从书页到现实" width="100%"><br>
+      <sub><strong>QUOTE-SYSTEM</strong> · 从书页到桥梁、工厂和公共空间</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="examples/showcase/11-public-library-section.png" alt="公共图书馆截面" width="100%"><br>
+      <sub><strong>STRUCTURED-SYSTEM</strong> · 图书馆、实验室与公共教育</sub>
+    </td>
+    <td align="center">
+      <img src="examples/showcase/20-print-workshop.png" alt="海报印刷工作台" width="100%"><br>
+      <sub><strong>PROCESS POSTER</strong> · 印刷、设计与集体制作</sub>
+    </td>
+  </tr>
+</table>
+
+更多样张见 [`examples/showcase/`](examples/showcase/)，其中还包括湖畔未来城市、黄金参考结构和两轮验证样张。
+
+## GPT Image 重绘示例：风景照 → 海报
+
+这组示例展示真实照片如何经过本 skill 的 `TOURISM-Intourist` 视觉合同，再交给 GPT Image 重绘。输入图仍保留雷峰塔在右侧、山体在左侧、湖面和游船在下方的空间关系；公开收录的输入照片已清除 EXIF 元数据。输出图将照片压成奶油纸、深蓝、橄榄绿、蓝灰和赭黄的有限套色海报，并保留一个真正有功能的底部标题带。
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="examples/gpt-image-redraw/input-leifeng-pagoda.jpg" alt="雷峰塔原始风景照片" width="100%"><br>
+      <sub><strong>INPUT</strong> · 普通风景照片</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="examples/gpt-image-redraw/output-leifeng-pagoda-gpt-image.png" alt="GPT Image 重绘的苏联冷战旅游海报" width="100%"><br>
       <sub><strong>OUTPUT</strong> · GPT Image + TOURISM-Intourist</sub>
     </td>
   </tr>
 </table>
 
-Read the [`visual contract and prompt`](examples/gpt-image-redraw/prompt.md) and the [`photo attribution record`](examples/gpt-image-redraw/attribution.md). Accurate Chinese, English, or Russian copy is intentionally added in post-production.
+对应的视觉合同和提示词见 [`examples/gpt-image-redraw/prompt.md`](examples/gpt-image-redraw/prompt.md)。准确的中文、英文或俄文标题建议在后期排版阶段加入；照片来源与许可记录见 [`examples/gpt-image-redraw/attribution.md`](examples/gpt-image-redraw/attribution.md)。
 
-## Showcase gallery
+## 黄金参考：结构化建设系统
 
-These are original generated samples from the latest visual tests. They demonstrate the branches and layout modes; they are not reproductions of historical originals. Accurate titles belong in the post-production type stage.
+![结构化建设系统黄金参考](assets/golden-reference-structured-system.png)
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="examples/showcase/01-structured-learning-center.png" alt="Structured learning center" width="100%"><br>
-      <sub><strong>FOCUS-SYSTEM</strong> · learning-center structure</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="examples/showcase/05-industrial-education-system.png" alt="Industrial education system" width="100%"><br>
-      <sub><strong>BUILDING-SYSTEM</strong> · industry, bridge, and technical education</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="examples/showcase/06-space-science-rocket.png" alt="Space science poster" width="100%"><br>
-      <sub><strong>SPACE-SCIENCE</strong> · red hand, rocket, Earth, and orbit</sub>
-    </td>
-    <td align="center">
-      <img src="examples/showcase/09-book-to-reality.png" alt="From book to reality" width="100%"><br>
-      <sub><strong>QUOTE-SYSTEM</strong> · from page to bridge, factory, and civic space</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="examples/showcase/11-public-library-section.png" alt="Public library section" width="100%"><br>
-      <sub><strong>STRUCTURED-SYSTEM</strong> · library, laboratory, and public education</sub>
-    </td>
-    <td align="center">
-      <img src="examples/showcase/20-print-workshop.png" alt="Poster print workshop" width="100%"><br>
-      <sub><strong>PROCESS POSTER</strong> · print, design, and collective making</sub>
-    </td>
-  </tr>
-</table>
+这张图只提供构图和印刷语法，不要求每张图都复制同样的留白：
 
-More samples live in [`examples/showcase/`](examples/showcase/), including the lakeside future city, the structured-system golden reference, and two rounds of validation images.
+- 奶油色旧纸和薄边框；
+- 右侧向上延伸的多层平台/公共系统；
+- 平台上的微型人物、桌面、工具和学习/生产关系；
+- 下方蓝灰远山、水面、道路、树木或台地作为现实基座；
+- 深海军蓝、蓝灰、橄榄绿、赭黄为主，红色只作行动标记；
+- 硬边平涂、有限套色、细纸纤维、网点和轻微套印偏差；
+- `GOLDEN-SYSTEM` 才使用大文字区；主体不突出时切换 `FOCUS-SYSTEM`。
 
-## Golden reference: structured building system
-
-![Golden reference for the structured building system](assets/golden-reference-structured-system.png)
-
-This image provides composition and print grammar; it is a reference system, not a requirement to reproduce the same whitespace in every image:
-
-- warm cream paper and a thin border;
-- a multi-level public system rising through the right side;
-- miniature people, desks, tools, and education/production relationships on the platforms;
-- blue-gray mountains, water, roads, trees, or terraces as the real-world base;
-- deep navy, blue-gray, olive, and ochre as the main roles, with red reserved for action;
-- hard-edge fills, limited ink separation, paper fiber, halftone, and restrained registration wear;
-- `GOLDEN-SYSTEM` uses a large text zone only when real copy needs it; switch to `FOCUS-SYSTEM` when the subject needs more weight.
-
-## Repository
+## 仓库结构
 
 ```text
 soviet-cold-war-aesthetic/
-├── SKILL.md                         # Core art-direction rules read by Codex
-├── agents/openai.yaml               # Skill-list metadata
-├── assets/                          # Golden reference resources
+├── SKILL.md                         # Codex 读取的核心艺术指导规则
+├── agents/openai.yaml                # 技能列表展示元数据
+├── assets/                           # 黄金参考资源
 ├── examples/
-│   ├── showcase/                    # Original generated showcase images
-│   ├── generated/                   # Two-round validation samples
-│   ├── gpt-image-redraw/            # Landscape photo → GPT Image poster redraw
+│   ├── showcase/                     # 本轮原创示例图
+│   ├── generated/                    # 两轮验证样张
+│   ├── gpt-image-redraw/              # 风景照 → GPT Image 海报重绘
 │   ├── structured-system-reference.md
 │   ├── reference-study.md
 │   ├── prompt-v1.md / prompt-v2.md
 │   └── iteration-log.md
 ├── LICENSE
-├── README.md                        # English default landing page
-└── README.zh-CN.md                  # Chinese version
+├── README.md                          # 中文默认首页
+└── README.en.md                       # English version
 ```
 
-The repository does not distribute user-provided historical reference images with unverified rights. The redraw demo includes a separately attributed CC BY 2.0 input photograph; all other public showcase images are original generated samples. Check the downstream model, typeface, and asset permissions before publishing a finished work.
+仓库不分发未核版权的历史参考图；公开示例仅包含原创生成样张和一张有独立署名与许可记录的 CC BY 2.0 输入照片。使用时仍应自行确认下游模型、字体和素材的授权边界。
 
 ## License
 

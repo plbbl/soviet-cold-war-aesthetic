@@ -12,7 +12,7 @@
 
 黄金参考：`../assets/golden-reference-structured-system.png`
 
-它不是需要复制的历史原作，也不是办公楼模板。用户参考图对应 `GOLDEN-SYSTEM`；借用的是结构。需要突出主体时用 `FOCUS-SYSTEM`，需要突出经典引文时用 `QUOTE-SYSTEM`：
+它不是需要复制的历史原作，也不是办公楼模板。黄金参考资产对应 `GOLDEN-SYSTEM`；借用的是结构。需要突出主体时用 `FOCUS-SYSTEM`，需要突出经典引文时用 `QUOTE-SYSTEM`：
 
 - `GOLDEN-SYSTEM`：左侧连续暖纸功能性文字区约 35%—50%，右侧切出画面的多层平台系统约 45%—55%；
 - `FOCUS-SYSTEM`：主体/系统约 55%—70%，文字区约 15%—30%，不保留无内容的大白块；
